@@ -2,6 +2,8 @@
 
 A clean, browser-based bingo caller for hosting live 75-ball bingo games. Track called numbers, display the last call, and show players the winning pattern — all in a single page with no setup.
 
+We used this for fun while playing a family Bingo in Baguio. Year 2025
+
 **▶️ Live app:** https://hernandezharries08.github.io/bingo-caller/
 
 ## Features
